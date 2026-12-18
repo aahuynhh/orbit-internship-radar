@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T17:53:45.736621+00:00",
-  "sourceBoardsChecked": 63,
+  "updatedAt": "2026-12-18T17:40:34.972424+00:00",
+  "sourceBoardsChecked": 64,
   "sourceBoardsConfigured": 113,
-  "count": 9,
+  "count": 14,
   "jobs": [
     {
       "id": "feed:Greenhouse:figma:6241542004",
@@ -24,7 +24,7 @@
       "source": "Greenhouse",
       "sourceDescription": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration,",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:32.849233+00:00"
+      "discoveredAt": "2026-12-18T17:40:32.217067+00:00"
     },
     {
       "id": "feed:Greenhouse:figma:6180005004",
@@ -46,7 +46,7 @@
       "source": "Greenhouse",
       "sourceDescription": "<div class=\"content-intro\"><p>Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration,",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:32.850005+00:00"
+      "discoveredAt": "2026-12-18T17:40:32.217752+00:00"
     },
     {
       "id": "feed:Greenhouse:databricks:8787352002",
@@ -68,7 +68,7 @@
       "source": "Greenhouse",
       "sourceDescription": "<p>(P-1594)</p>\n<p>At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business.</p>\n<p>As a Product<strong> </strong>Design<strong> </strong>Intern,<strong> </strong>you will<strong> </strong>jo",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:33.035169+00:00"
+      "discoveredAt": "2026-12-18T17:40:33.247147+00:00"
     },
     {
       "id": "feed:Ashby:notion:ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9",
@@ -90,7 +90,7 @@
       "source": "Ashby",
       "sourceDescription": "Who We Are  Notion is the collaborative AI workspace where teams and agents  think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.    Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still ",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:32.696780+00:00"
+      "discoveredAt": "2026-12-18T17:40:32.109103+00:00"
     },
     {
       "id": "feed:Greenhouse:pinterest:8140217",
@@ -112,7 +112,7 @@
       "source": "Greenhouse",
       "sourceDescription": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p>\n<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>\n<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate ",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:32.894087+00:00"
+      "discoveredAt": "2026-12-18T17:40:32.378490+00:00"
     },
     {
       "id": "feed:Greenhouse:robinhood:8406644",
@@ -134,13 +134,13 @@
       "source": "Greenhouse",
       "sourceDescription": "<div class=\"content-intro\"><h2>Join us in building the future of finance.</h2>\n<p>Our mission is to democratize finance for all. <a href=\"https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048\" target=\"_blank\">An estimated $124 trillion of assets</a> will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial s",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:33.431043+00:00"
+      "discoveredAt": "2026-12-18T17:40:32.879101+00:00"
     },
     {
-      "id": "feed:Greenhouse:stripe:8332681",
-      "company": "Stripe",
-      "role": "Product Design Intern",
-      "location": "San Francisco, Seattle, New York City",
+      "id": "feed:Lever:palantir:1a935143-e857-480c-bc5a-ad625d754eb6",
+      "company": "Palantir",
+      "role": "Product Designer, Internship",
+      "location": "New York, NY",
       "workType": "Not specified",
       "pay": null,
       "payUnit": "hour",
@@ -150,13 +150,123 @@
       "status": "Saved",
       "priority": "Medium",
       "deadlineCertainty": "Unverified",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+      "url": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6",
+      "nextAction": "Review the official posting and verify deadline, pay and relocation",
+      "notes": "Automatically discovered via public Lever employer board; verify Summer 2027 eligibility and details.",
+      "source": "Lever",
+      "sourceDescription": "A World-Changing Company \n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nThe Palantir Design Team is responsible for the human experience of using our software. Our team is growing rapidly, but we're committed to creating a tight-knit team environment that ",
+      "compensationText": "",
+      "discoveredAt": "2026-12-18T17:40:33.865318+00:00"
+    },
+    {
+      "id": "feed:Lever:palantir:44129013-01e0-4699-8fc1-7a189bb37b63",
+      "company": "Palantir",
+      "role": "Product Designer, Internship",
+      "location": "London, United Kingdom",
+      "workType": "Not specified",
+      "pay": null,
+      "payUnit": "hour",
+      "relocation": "Unknown",
+      "housing": "Unknown",
+      "due": "",
+      "status": "Saved",
+      "priority": "Medium",
+      "deadlineCertainty": "Unverified",
+      "url": "https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63",
+      "nextAction": "Review the official posting and verify deadline, pay and relocation",
+      "notes": "Automatically discovered via public Lever employer board; verify Summer 2027 eligibility and details.",
+      "source": "Lever",
+      "sourceDescription": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nThe Palantir Design Team is responsible for the human experience of using our software. Our team is growing rapidly, but we're committed to creating a tight-knit team environment that f",
+      "compensationText": "",
+      "discoveredAt": "2026-12-18T17:40:33.865347+00:00"
+    },
+    {
+      "id": "feed:Lever:palantir:8f7bbffa-92aa-4d25-9586-943b3322a27d",
+      "company": "Palantir",
+      "role": "Product Designer, Internship - US Government",
+      "location": "New York, NY",
+      "workType": "Not specified",
+      "pay": null,
+      "payUnit": "hour",
+      "relocation": "Unknown",
+      "housing": "Unknown",
+      "due": "",
+      "status": "Saved",
+      "priority": "Medium",
+      "deadlineCertainty": "Unverified",
+      "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
+      "nextAction": "Review the official posting and verify deadline, pay and relocation",
+      "notes": "Automatically discovered via public Lever employer board; verify Summer 2027 eligibility and details.",
+      "source": "Lever",
+      "sourceDescription": "A World-Changing Company \n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nThe Palantir Design Team is responsible for the human experience of using our software. Our team is growing rapidly, but we're committed to creating a tight-knit team environment that ",
+      "compensationText": "",
+      "discoveredAt": "2026-12-18T17:40:33.865357+00:00"
+    },
+    {
+      "id": "feed:Lever:palantir:9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+      "company": "Palantir",
+      "role": "Product Designer, Internship - US Government",
+      "location": "Palo Alto, CA",
+      "workType": "Not specified",
+      "pay": null,
+      "payUnit": "hour",
+      "relocation": "Unknown",
+      "housing": "Unknown",
+      "due": "",
+      "status": "Saved",
+      "priority": "Medium",
+      "deadlineCertainty": "Unverified",
+      "url": "https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+      "nextAction": "Review the official posting and verify deadline, pay and relocation",
+      "notes": "Automatically discovered via public Lever employer board; verify Summer 2027 eligibility and details.",
+      "source": "Lever",
+      "sourceDescription": "A World-Changing Company \n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nThe Palantir Design Team is responsible for the human experience of using our software. Our team is growing rapidly, but we're committed to creating a tight-knit team environment that ",
+      "compensationText": "",
+      "discoveredAt": "2026-12-18T17:40:33.865367+00:00"
+    },
+    {
+      "id": "feed:Lever:palantir:fa060d94-f85d-4d02-be58-b81787fe57e5",
+      "company": "Palantir",
+      "role": "Product Designer, Internship - US Government",
+      "location": "Washington, D.C.",
+      "workType": "Not specified",
+      "pay": null,
+      "payUnit": "hour",
+      "relocation": "Unknown",
+      "housing": "Unknown",
+      "due": "",
+      "status": "Saved",
+      "priority": "Medium",
+      "deadlineCertainty": "Unverified",
+      "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5",
+      "nextAction": "Review the official posting and verify deadline, pay and relocation",
+      "notes": "Automatically discovered via public Lever employer board; verify Summer 2027 eligibility and details.",
+      "source": "Lever",
+      "sourceDescription": "A World-Changing Company \n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nThe Palantir Design Team is responsible for the human experience of using our software. Our team is growing rapidly, but we're committed to creating a tight-knit team environment that ",
+      "compensationText": "",
+      "discoveredAt": "2026-12-18T17:40:33.865376+00:00"
+    },
+    {
+      "id": "feed:Greenhouse:stripe:8332683",
+      "company": "Stripe",
+      "role": "Product Design Intern",
+      "location": "Toronto",
+      "workType": "Not specified",
+      "pay": null,
+      "payUnit": "hour",
+      "relocation": "Unknown",
+      "housing": "Unknown",
+      "due": "",
+      "status": "Saved",
+      "priority": "Medium",
+      "deadlineCertainty": "Unverified",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332683",
       "nextAction": "Review the official posting and verify deadline, pay and relocation",
       "notes": "Automatically discovered via public Greenhouse employer board; verify Summer 2027 eligibility and details.",
       "source": "Greenhouse",
       "sourceDescription": "<h3 style=\"line-height: 1.4;\"><strong>About Stripe</strong></h3>\n<p style=\"line-height: 1.4;\">Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million <a href=\"https://stripe.com/customers\">businesses</a> build on Stripe, spanning the economic front",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:33.950958+00:00"
+      "discoveredAt": "2026-12-18T17:40:34.110953+00:00"
     },
     {
       "id": "feed:Greenhouse:lyft:8817900002",
@@ -178,7 +288,7 @@
       "source": "Greenhouse",
       "sourceDescription": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p>\n<p>Content Systems is the heart of Lyft's language ecosystem. The team is made up of two distinct disciplines, Content Design and Learning Experience Design, who create and own language across Lyft's in-app experiences that help customers succeed on the Lyft platform.</p>\n<p><strong>We're looking for a Content Design inter",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:34.089092+00:00"
+      "discoveredAt": "2026-12-18T17:40:33.735367+00:00"
     },
     {
       "id": "feed:Greenhouse:lyft:8797069002",
@@ -200,7 +310,7 @@
       "source": "Greenhouse",
       "sourceDescription": "<p>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.</p>\n<p>Lyft is seeking a Mixed Methods User Experience Research Intern to join our team, which aspires to elevate the user experience for our drivers and riders across 300+ cities nationwide. You will conduct research studies, as well as participate in studies alongside more senior researchers from which you’ll gain strong men",
       "compensationText": "",
-      "discoveredAt": "2026-12-17T17:53:34.096895+00:00"
+      "discoveredAt": "2026-12-18T17:40:33.744312+00:00"
     }
   ]
 }
